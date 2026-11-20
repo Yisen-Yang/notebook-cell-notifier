@@ -9,7 +9,7 @@
   "icon": "icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Yisen-Yang125/notebook-cell-notifier.git"
+    "url": "https://github.com/Yisen-Yang/notebook-cell-notifier.git"
   },
   "engines": {
     "vscode": "^1.75.0"
