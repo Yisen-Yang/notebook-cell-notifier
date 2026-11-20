@@ -1,0 +1,20 @@
+# Backups
+*.bak
+*.bak_orig
+*.bak_*
+
+# Node
+node_modules/
+*.vsix
+*.tgz
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.token

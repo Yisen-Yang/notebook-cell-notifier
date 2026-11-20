@@ -1,0 +1,11 @@
+.vscode/**
+.gitignore
+.vscodeignore
+*.vsix
+*.bak
+*.bak_orig
+*.bak_*
+*.log
+*.token
+**/*.map
+node_modules/

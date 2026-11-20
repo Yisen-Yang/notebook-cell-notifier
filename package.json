@@ -1,0 +1,93 @@
+{
+  "name": "notebook-cell-notifier",
+  "displayName": "Notebook Cell Notifier",
+  "description": "Live run timer and completion notifications for notebook cells (works in VS Code + Jupyter and Positron).",
+  "version": "0.2.0",
+  "publisher": "Yisen-Yang",
+  "author": "Yisen-Yang",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yisen-Yang125/notebook-cell-notifier.git"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Data Science"
+  ],
+  "keywords": [
+    "notebook",
+    "cell",
+    "notification",
+    "timer",
+    "jupyter",
+    "positron",
+    "R"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Notebook Cell Notifier",
+      "properties": {
+        "notebookCellNotifier.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Master switch: show the live run timer and notify when a cell finishes."
+        },
+        "notebookCellNotifier.showTimer": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show elapsed time in the status bar while a cell is running (refreshes every 0.5s)."
+        },
+        "notebookCellNotifier.notifyOnSuccess": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a notification when a cell finishes successfully."
+        },
+        "notebookCellNotifier.notifyOnFailure": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a persistent error notification when a cell fails, including the last error line. Ignores the minimum-duration setting."
+        },
+        "notebookCellNotifier.minDurationSeconds": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "description": "Minimum run time (seconds) before a success notification is shown. 0 means always notify. Failure notifications ignore this."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "notebookCellNotifier.focusRunning",
+        "title": "Notebook Cell Notifier: Jump to running cell"
+      },
+      {
+        "command": "notebookCellNotifier.diagnose",
+        "title": "Notebook Cell Notifier: Diagnose cell execution states"
+      },
+      {
+        "command": "notebookCellNotifier.apiDump",
+        "title": "Notebook Cell Notifier: Dump Positron extension API"
+      },
+      {
+        "command": "notebookCellNotifier.testRun",
+        "title": "Notebook Cell Notifier: Run a cell (diagnostic)"
+      },
+      {
+        "command": "notebookCellNotifier.testFail",
+        "title": "Notebook Cell Notifier: Self-test failure notification"
+      },
+      {
+        "command": "notebookCellNotifier.testClean",
+        "title": "Notebook Cell Notifier: Clean up self-test cells"
+      }
+    ]
+  }
+}
