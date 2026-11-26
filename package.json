@@ -11,6 +11,14 @@
     "type": "git",
     "url": "https://github.com/Yisen-Yang/notebook-cell-notifier.git"
   },
+  "homepage": "https://github.com/Yisen-Yang/notebook-cell-notifier#readme",
+  "bugs": {
+    "url": "https://github.com/Yisen-Yang/notebook-cell-notifier/issues"
+  },
+  "galleryBanner": {
+    "color": "#1f4e79",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.75.0"
   },
